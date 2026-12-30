@@ -1,0 +1,10 @@
+S2 checks:
+       model  grid  occupied  effective  effective_fraction
+        FHN    50       477 319.627325            0.624272
+        FHN   100       511 357.574176            0.698387
+Gray--Scott    50       461 367.736509            0.718235
+Gray--Scott   100       505 415.359991            0.811250
+Cluster k= 2 results:
+                                        dataset   n  k                             baseline                         comparison      ARI      NMI
+P1 archived FHN 400 grouped rows; advanced_4_3 400  2 k-means (random_state=42, n_init=20) Gaussian mixture (full covariance) 0.477556 0.401846
+P1 archived FHN 400 grouped rows; advanced_4_3 400  2 k-means (random_state=42, n_init=20)                  Ward hierarchical 0.781604 0.669774

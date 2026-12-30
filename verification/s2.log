@@ -1,0 +1,14 @@
+TuringP_05_16 n= 1600 constant= 1384 fraction= 0.865000
+TuringP_05_17 n= 1600 constant= 1374 fraction= 0.858750
+TuringP_05_18 n= 1600 constant= 1379 fraction= 0.861875
+TuringP_05_19 n= 1600 constant= 1393 fraction= 0.870625
+TuringP_05_20 n= 1600 constant= 1394 fraction= 0.871250
+TuringP_05_21 n= 1600 constant= 1414 fraction= 0.883750
+TuringP_05_22 n= 1600 constant= 1409 fraction= 0.880625
+TuringP_05_25 n= 1600 constant= 1399 fraction= 0.874375
+TuringP_05_26 n= 1600 constant= 1402 fraction= 0.876250
+TuringP_05_28 n= 1600 constant= 1401 fraction= 0.875625
+TuringP_05_29 n= 1600 constant= 1396 fraction= 0.872500
+MAX ORIGINAL-RECON diff {'occ_max_abs_mean_difference': np.float64(6.938893903907228e-17), 'entropy_max_abs_mean_difference': np.float64(1.0408340855860843e-16)}
+MAX bound at B32 0.16808593749999998
+ERRORS []

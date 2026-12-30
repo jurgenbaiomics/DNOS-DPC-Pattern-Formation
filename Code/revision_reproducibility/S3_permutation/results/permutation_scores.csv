@@ -1,0 +1,481 @@
+model,snapshot,field,permutation,DPC
+FHN,A,a,1,0.9716
+FHN,A,a,2,0.9716
+FHN,A,a,3,0.9712
+FHN,A,a,4,0.9724
+FHN,A,a,5,0.9724
+FHN,A,a,6,0.9732
+FHN,A,a,7,0.9712
+FHN,A,a,8,0.972
+FHN,A,a,9,0.9716
+FHN,A,a,10,0.9724
+FHN,A,a,11,0.9712
+FHN,A,a,12,0.9712
+FHN,A,a,13,0.972
+FHN,A,a,14,0.9728
+FHN,A,a,15,0.97
+FHN,A,a,16,0.972
+FHN,A,a,17,0.9712
+FHN,A,a,18,0.9724
+FHN,A,a,19,0.972
+FHN,A,a,20,0.9716
+FHN,A,a,21,0.9712
+FHN,A,a,22,0.972
+FHN,A,a,23,0.972
+FHN,A,a,24,0.9724
+FHN,A,a,25,0.9732
+FHN,A,a,26,0.9712
+FHN,A,a,27,0.972
+FHN,A,a,28,0.9708
+FHN,A,a,29,0.972
+FHN,A,a,30,0.9724
+FHN,A,a,31,0.9712
+FHN,A,a,32,0.9716
+FHN,A,b,1,1.0092
+FHN,A,b,2,1.0092
+FHN,A,b,3,1.0092
+FHN,A,b,4,1.0092
+FHN,A,b,5,1.0092
+FHN,A,b,6,1.0092
+FHN,A,b,7,1.0092
+FHN,A,b,8,1.0092
+FHN,A,b,9,1.0092
+FHN,A,b,10,1.0092
+FHN,A,b,11,1.0092
+FHN,A,b,12,1.0092
+FHN,A,b,13,1.0092
+FHN,A,b,14,1.0092
+FHN,A,b,15,1.0092
+FHN,A,b,16,1.0092
+FHN,A,b,17,1.0092
+FHN,A,b,18,1.0092
+FHN,A,b,19,1.0092
+FHN,A,b,20,1.0092
+FHN,A,b,21,1.0092
+FHN,A,b,22,1.0092
+FHN,A,b,23,1.0092
+FHN,A,b,24,1.0092
+FHN,A,b,25,1.0092
+FHN,A,b,26,1.0092
+FHN,A,b,27,1.0092
+FHN,A,b,28,1.0092
+FHN,A,b,29,1.0092
+FHN,A,b,30,1.0092
+FHN,A,b,31,1.0092
+FHN,A,b,32,1.0092
+FHN,D,a,1,0.9502
+FHN,D,a,2,0.9503
+FHN,D,a,3,0.9507
+FHN,D,a,4,0.9506
+FHN,D,a,5,0.9507
+FHN,D,a,6,0.9509
+FHN,D,a,7,0.9502
+FHN,D,a,8,0.9508
+FHN,D,a,9,0.9499
+FHN,D,a,10,0.9506
+FHN,D,a,11,0.9509
+FHN,D,a,12,0.9505
+FHN,D,a,13,0.9504
+FHN,D,a,14,0.9509
+FHN,D,a,15,0.9509
+FHN,D,a,16,0.9504
+FHN,D,a,17,0.9504
+FHN,D,a,18,0.9502
+FHN,D,a,19,0.9507
+FHN,D,a,20,0.9502
+FHN,D,a,21,0.9503
+FHN,D,a,22,0.9507
+FHN,D,a,23,0.9509
+FHN,D,a,24,0.9507
+FHN,D,a,25,0.9506
+FHN,D,a,26,0.9501
+FHN,D,a,27,0.9502
+FHN,D,a,28,0.9505
+FHN,D,a,29,0.9509
+FHN,D,a,30,0.9503
+FHN,D,a,31,0.9505
+FHN,D,a,32,0.9504
+FHN,D,b,1,0.9925
+FHN,D,b,2,0.9925
+FHN,D,b,3,0.9921
+FHN,D,b,4,0.9925
+FHN,D,b,5,0.9922
+FHN,D,b,6,0.9923
+FHN,D,b,7,0.9921
+FHN,D,b,8,0.9925
+FHN,D,b,9,0.9923
+FHN,D,b,10,0.9921
+FHN,D,b,11,0.9922
+FHN,D,b,12,0.9921
+FHN,D,b,13,0.9922
+FHN,D,b,14,0.9922
+FHN,D,b,15,0.9924
+FHN,D,b,16,0.9921
+FHN,D,b,17,0.9922
+FHN,D,b,18,0.9926
+FHN,D,b,19,0.9923
+FHN,D,b,20,0.9921
+FHN,D,b,21,0.9921
+FHN,D,b,22,0.9918
+FHN,D,b,23,0.9921
+FHN,D,b,24,0.9918
+FHN,D,b,25,0.9924
+FHN,D,b,26,0.9922
+FHN,D,b,27,0.9924
+FHN,D,b,28,0.9922
+FHN,D,b,29,0.9923
+FHN,D,b,30,0.9923
+FHN,D,b,31,0.9925
+FHN,D,b,32,0.9923
+FHN,E,a,1,0.968
+FHN,E,a,2,0.9668
+FHN,E,a,3,0.9668
+FHN,E,a,4,0.9676
+FHN,E,a,5,0.9668
+FHN,E,a,6,0.9688
+FHN,E,a,7,0.968
+FHN,E,a,8,0.9672
+FHN,E,a,9,0.9688
+FHN,E,a,10,0.9668
+FHN,E,a,11,0.9676
+FHN,E,a,12,0.968
+FHN,E,a,13,0.9668
+FHN,E,a,14,0.968
+FHN,E,a,15,0.968
+FHN,E,a,16,0.9668
+FHN,E,a,17,0.9684
+FHN,E,a,18,0.9688
+FHN,E,a,19,0.9692
+FHN,E,a,20,0.968
+FHN,E,a,21,0.9684
+FHN,E,a,22,0.9668
+FHN,E,a,23,0.9684
+FHN,E,a,24,0.968
+FHN,E,a,25,0.968
+FHN,E,a,26,0.9668
+FHN,E,a,27,0.968
+FHN,E,a,28,0.968
+FHN,E,a,29,0.9684
+FHN,E,a,30,0.9692
+FHN,E,a,31,0.9684
+FHN,E,a,32,0.9676
+FHN,E,b,1,1.0092
+FHN,E,b,2,1.0092
+FHN,E,b,3,1.0092
+FHN,E,b,4,1.0092
+FHN,E,b,5,1.0092
+FHN,E,b,6,1.0092
+FHN,E,b,7,1.0092
+FHN,E,b,8,1.0092
+FHN,E,b,9,1.0092
+FHN,E,b,10,1.0092
+FHN,E,b,11,1.0092
+FHN,E,b,12,1.0092
+FHN,E,b,13,1.0092
+FHN,E,b,14,1.0092
+FHN,E,b,15,1.0092
+FHN,E,b,16,1.0092
+FHN,E,b,17,1.0092
+FHN,E,b,18,1.0092
+FHN,E,b,19,1.0092
+FHN,E,b,20,1.0092
+FHN,E,b,21,1.0092
+FHN,E,b,22,1.0092
+FHN,E,b,23,1.0092
+FHN,E,b,24,1.0092
+FHN,E,b,25,1.0092
+FHN,E,b,26,1.0092
+FHN,E,b,27,1.0092
+FHN,E,b,28,1.0092
+FHN,E,b,29,1.0092
+FHN,E,b,30,1.0092
+FHN,E,b,31,1.0092
+FHN,E,b,32,1.0092
+Gray--Scott,A,a,1,0.9968
+Gray--Scott,A,a,2,0.9968
+Gray--Scott,A,a,3,0.9968
+Gray--Scott,A,a,4,0.9968
+Gray--Scott,A,a,5,0.9968
+Gray--Scott,A,a,6,0.9964
+Gray--Scott,A,a,7,0.9976
+Gray--Scott,A,a,8,0.996
+Gray--Scott,A,a,9,0.9968
+Gray--Scott,A,a,10,0.996
+Gray--Scott,A,a,11,0.996
+Gray--Scott,A,a,12,0.996
+Gray--Scott,A,a,13,0.996
+Gray--Scott,A,a,14,0.996
+Gray--Scott,A,a,15,0.9968
+Gray--Scott,A,a,16,0.9968
+Gray--Scott,A,a,17,0.9964
+Gray--Scott,A,a,18,0.996
+Gray--Scott,A,a,19,0.9972
+Gray--Scott,A,a,20,0.996
+Gray--Scott,A,a,21,0.996
+Gray--Scott,A,a,22,0.9968
+Gray--Scott,A,a,23,0.996
+Gray--Scott,A,a,24,0.996
+Gray--Scott,A,a,25,0.996
+Gray--Scott,A,a,26,0.996
+Gray--Scott,A,a,27,0.996
+Gray--Scott,A,a,28,0.9976
+Gray--Scott,A,a,29,0.996
+Gray--Scott,A,a,30,0.996
+Gray--Scott,A,a,31,0.9968
+Gray--Scott,A,a,32,0.996
+Gray--Scott,A,b,1,0.9956
+Gray--Scott,A,b,2,0.9956
+Gray--Scott,A,b,3,0.9964
+Gray--Scott,A,b,4,0.9956
+Gray--Scott,A,b,5,0.9956
+Gray--Scott,A,b,6,0.9956
+Gray--Scott,A,b,7,0.9956
+Gray--Scott,A,b,8,0.9964
+Gray--Scott,A,b,9,0.9964
+Gray--Scott,A,b,10,0.9956
+Gray--Scott,A,b,11,0.9956
+Gray--Scott,A,b,12,0.9956
+Gray--Scott,A,b,13,0.9964
+Gray--Scott,A,b,14,0.9956
+Gray--Scott,A,b,15,0.9964
+Gray--Scott,A,b,16,0.9956
+Gray--Scott,A,b,17,0.9956
+Gray--Scott,A,b,18,0.9956
+Gray--Scott,A,b,19,0.9956
+Gray--Scott,A,b,20,0.996
+Gray--Scott,A,b,21,0.9956
+Gray--Scott,A,b,22,0.9964
+Gray--Scott,A,b,23,0.9956
+Gray--Scott,A,b,24,0.9956
+Gray--Scott,A,b,25,0.9956
+Gray--Scott,A,b,26,0.9956
+Gray--Scott,A,b,27,0.9956
+Gray--Scott,A,b,28,0.996
+Gray--Scott,A,b,29,0.9964
+Gray--Scott,A,b,30,0.9956
+Gray--Scott,A,b,31,0.9956
+Gray--Scott,A,b,32,0.9956
+Gray--Scott,D,a,1,0.9775
+Gray--Scott,D,a,2,0.9778
+Gray--Scott,D,a,3,0.9779
+Gray--Scott,D,a,4,0.9778
+Gray--Scott,D,a,5,0.9777
+Gray--Scott,D,a,6,0.9778
+Gray--Scott,D,a,7,0.9777
+Gray--Scott,D,a,8,0.9775
+Gray--Scott,D,a,9,0.978
+Gray--Scott,D,a,10,0.9774
+Gray--Scott,D,a,11,0.9778
+Gray--Scott,D,a,12,0.978
+Gray--Scott,D,a,13,0.9776
+Gray--Scott,D,a,14,0.9779
+Gray--Scott,D,a,15,0.9779
+Gray--Scott,D,a,16,0.978
+Gray--Scott,D,a,17,0.9778
+Gray--Scott,D,a,18,0.9777
+Gray--Scott,D,a,19,0.9778
+Gray--Scott,D,a,20,0.9777
+Gray--Scott,D,a,21,0.978
+Gray--Scott,D,a,22,0.978
+Gray--Scott,D,a,23,0.9778
+Gray--Scott,D,a,24,0.978
+Gray--Scott,D,a,25,0.9775
+Gray--Scott,D,a,26,0.9774
+Gray--Scott,D,a,27,0.978
+Gray--Scott,D,a,28,0.9781
+Gray--Scott,D,a,29,0.9779
+Gray--Scott,D,a,30,0.9776
+Gray--Scott,D,a,31,0.9776
+Gray--Scott,D,a,32,0.9779
+Gray--Scott,D,b,1,0.9757
+Gray--Scott,D,b,2,0.9756
+Gray--Scott,D,b,3,0.9757
+Gray--Scott,D,b,4,0.9755
+Gray--Scott,D,b,5,0.9754
+Gray--Scott,D,b,6,0.9758
+Gray--Scott,D,b,7,0.9755
+Gray--Scott,D,b,8,0.9757
+Gray--Scott,D,b,9,0.976
+Gray--Scott,D,b,10,0.9755
+Gray--Scott,D,b,11,0.9754
+Gray--Scott,D,b,12,0.9757
+Gray--Scott,D,b,13,0.9756
+Gray--Scott,D,b,14,0.9758
+Gray--Scott,D,b,15,0.9753
+Gray--Scott,D,b,16,0.9753
+Gray--Scott,D,b,17,0.9755
+Gray--Scott,D,b,18,0.9755
+Gray--Scott,D,b,19,0.9756
+Gray--Scott,D,b,20,0.9754
+Gray--Scott,D,b,21,0.9755
+Gray--Scott,D,b,22,0.9756
+Gray--Scott,D,b,23,0.9756
+Gray--Scott,D,b,24,0.9755
+Gray--Scott,D,b,25,0.9755
+Gray--Scott,D,b,26,0.9755
+Gray--Scott,D,b,27,0.9753
+Gray--Scott,D,b,28,0.9756
+Gray--Scott,D,b,29,0.9756
+Gray--Scott,D,b,30,0.9753
+Gray--Scott,D,b,31,0.9758
+Gray--Scott,D,b,32,0.9755
+Gray--Scott,E,a,1,0.9964
+Gray--Scott,E,a,2,0.9964
+Gray--Scott,E,a,3,0.9964
+Gray--Scott,E,a,4,0.9964
+Gray--Scott,E,a,5,0.9972
+Gray--Scott,E,a,6,0.9964
+Gray--Scott,E,a,7,0.9964
+Gray--Scott,E,a,8,0.9976
+Gray--Scott,E,a,9,0.9964
+Gray--Scott,E,a,10,0.9964
+Gray--Scott,E,a,11,0.9972
+Gray--Scott,E,a,12,0.9964
+Gray--Scott,E,a,13,0.9972
+Gray--Scott,E,a,14,0.9972
+Gray--Scott,E,a,15,0.9964
+Gray--Scott,E,a,16,0.9964
+Gray--Scott,E,a,17,0.998
+Gray--Scott,E,a,18,0.9964
+Gray--Scott,E,a,19,0.9964
+Gray--Scott,E,a,20,0.9972
+Gray--Scott,E,a,21,0.9964
+Gray--Scott,E,a,22,0.9972
+Gray--Scott,E,a,23,0.9976
+Gray--Scott,E,a,24,0.9964
+Gray--Scott,E,a,25,0.9964
+Gray--Scott,E,a,26,0.9964
+Gray--Scott,E,a,27,0.9976
+Gray--Scott,E,a,28,0.9964
+Gray--Scott,E,a,29,0.9964
+Gray--Scott,E,a,30,0.9968
+Gray--Scott,E,a,31,0.9964
+Gray--Scott,E,a,32,0.9976
+Gray--Scott,E,b,1,0.9912
+Gray--Scott,E,b,2,0.9912
+Gray--Scott,E,b,3,0.9924
+Gray--Scott,E,b,4,0.9924
+Gray--Scott,E,b,5,0.9912
+Gray--Scott,E,b,6,0.9912
+Gray--Scott,E,b,7,0.992
+Gray--Scott,E,b,8,0.992
+Gray--Scott,E,b,9,0.9912
+Gray--Scott,E,b,10,0.9912
+Gray--Scott,E,b,11,0.992
+Gray--Scott,E,b,12,0.9924
+Gray--Scott,E,b,13,0.9924
+Gray--Scott,E,b,14,0.992
+Gray--Scott,E,b,15,0.9912
+Gray--Scott,E,b,16,0.9912
+Gray--Scott,E,b,17,0.9912
+Gray--Scott,E,b,18,0.9912
+Gray--Scott,E,b,19,0.9912
+Gray--Scott,E,b,20,0.9924
+Gray--Scott,E,b,21,0.9924
+Gray--Scott,E,b,22,0.9924
+Gray--Scott,E,b,23,0.9924
+Gray--Scott,E,b,24,0.9924
+Gray--Scott,E,b,25,0.9912
+Gray--Scott,E,b,26,0.9912
+Gray--Scott,E,b,27,0.9912
+Gray--Scott,E,b,28,0.9924
+Gray--Scott,E,b,29,0.9912
+Gray--Scott,E,b,30,0.992
+Gray--Scott,E,b,31,0.9924
+Gray--Scott,E,b,32,0.9912
+IID 8-bit noise,synthetic,u,1,1.0092
+IID 8-bit noise,synthetic,u,2,1.0092
+IID 8-bit noise,synthetic,u,3,1.0092
+IID 8-bit noise,synthetic,u,4,1.0092
+IID 8-bit noise,synthetic,u,5,1.0092
+IID 8-bit noise,synthetic,u,6,1.0092
+IID 8-bit noise,synthetic,u,7,1.0092
+IID 8-bit noise,synthetic,u,8,1.0092
+IID 8-bit noise,synthetic,u,9,1.0092
+IID 8-bit noise,synthetic,u,10,1.0092
+IID 8-bit noise,synthetic,u,11,1.0092
+IID 8-bit noise,synthetic,u,12,1.0092
+IID 8-bit noise,synthetic,u,13,1.0092
+IID 8-bit noise,synthetic,u,14,1.0092
+IID 8-bit noise,synthetic,u,15,1.0092
+IID 8-bit noise,synthetic,u,16,1.0092
+IID 8-bit noise,synthetic,u,17,1.0092
+IID 8-bit noise,synthetic,u,18,1.0092
+IID 8-bit noise,synthetic,u,19,1.0092
+IID 8-bit noise,synthetic,u,20,1.0092
+IID 8-bit noise,synthetic,u,21,1.0092
+IID 8-bit noise,synthetic,u,22,1.0092
+IID 8-bit noise,synthetic,u,23,1.0092
+IID 8-bit noise,synthetic,u,24,1.0092
+IID 8-bit noise,synthetic,u,25,1.0092
+IID 8-bit noise,synthetic,u,26,1.0092
+IID 8-bit noise,synthetic,u,27,1.0092
+IID 8-bit noise,synthetic,u,28,1.0092
+IID 8-bit noise,synthetic,u,29,1.0092
+IID 8-bit noise,synthetic,u,30,1.0092
+IID 8-bit noise,synthetic,u,31,1.0092
+IID 8-bit noise,synthetic,u,32,1.0092
+Synthetic stripes,synthetic,u,1,0.192
+Synthetic stripes,synthetic,u,2,0.1888
+Synthetic stripes,synthetic,u,3,0.1904
+Synthetic stripes,synthetic,u,4,0.19
+Synthetic stripes,synthetic,u,5,0.192
+Synthetic stripes,synthetic,u,6,0.1912
+Synthetic stripes,synthetic,u,7,0.1932
+Synthetic stripes,synthetic,u,8,0.1928
+Synthetic stripes,synthetic,u,9,0.1884
+Synthetic stripes,synthetic,u,10,0.1884
+Synthetic stripes,synthetic,u,11,0.1884
+Synthetic stripes,synthetic,u,12,0.192
+Synthetic stripes,synthetic,u,13,0.19
+Synthetic stripes,synthetic,u,14,0.1908
+Synthetic stripes,synthetic,u,15,0.1888
+Synthetic stripes,synthetic,u,16,0.1892
+Synthetic stripes,synthetic,u,17,0.1892
+Synthetic stripes,synthetic,u,18,0.1928
+Synthetic stripes,synthetic,u,19,0.1924
+Synthetic stripes,synthetic,u,20,0.1896
+Synthetic stripes,synthetic,u,21,0.19
+Synthetic stripes,synthetic,u,22,0.1928
+Synthetic stripes,synthetic,u,23,0.1916
+Synthetic stripes,synthetic,u,24,0.1948
+Synthetic stripes,synthetic,u,25,0.1932
+Synthetic stripes,synthetic,u,26,0.1884
+Synthetic stripes,synthetic,u,27,0.1936
+Synthetic stripes,synthetic,u,28,0.19
+Synthetic stripes,synthetic,u,29,0.1912
+Synthetic stripes,synthetic,u,30,0.194
+Synthetic stripes,synthetic,u,31,0.1896
+Synthetic stripes,synthetic,u,32,0.1904
+IID continuous noise,synthetic,u,1,1.0092
+IID continuous noise,synthetic,u,2,1.0092
+IID continuous noise,synthetic,u,3,1.0092
+IID continuous noise,synthetic,u,4,1.0092
+IID continuous noise,synthetic,u,5,1.0092
+IID continuous noise,synthetic,u,6,1.0092
+IID continuous noise,synthetic,u,7,1.0092
+IID continuous noise,synthetic,u,8,1.0092
+IID continuous noise,synthetic,u,9,1.0092
+IID continuous noise,synthetic,u,10,1.0092
+IID continuous noise,synthetic,u,11,1.0092
+IID continuous noise,synthetic,u,12,1.0092
+IID continuous noise,synthetic,u,13,1.0092
+IID continuous noise,synthetic,u,14,1.0092
+IID continuous noise,synthetic,u,15,1.0092
+IID continuous noise,synthetic,u,16,1.0092
+IID continuous noise,synthetic,u,17,1.0092
+IID continuous noise,synthetic,u,18,1.0092
+IID continuous noise,synthetic,u,19,1.0092
+IID continuous noise,synthetic,u,20,1.0092
+IID continuous noise,synthetic,u,21,1.0092
+IID continuous noise,synthetic,u,22,1.0092
+IID continuous noise,synthetic,u,23,1.0092
+IID continuous noise,synthetic,u,24,1.0092
+IID continuous noise,synthetic,u,25,1.0092
+IID continuous noise,synthetic,u,26,1.0092
+IID continuous noise,synthetic,u,27,1.0092
+IID continuous noise,synthetic,u,28,1.0092
+IID continuous noise,synthetic,u,29,1.0092
+IID continuous noise,synthetic,u,30,1.0092
+IID continuous noise,synthetic,u,31,1.0092
+IID continuous noise,synthetic,u,32,1.0092

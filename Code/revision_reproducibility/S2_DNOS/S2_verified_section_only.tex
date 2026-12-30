@@ -1,0 +1,54 @@
+\section{Bin-resolution sensitivity of occupied-bin DNOS}
+\label{sec:supp_dnos}
+
+The operational DNOS measure in the main text is the number of occupied
+intensity bins $N_{\mathrm{occ}}(B)=|\{i:n_i>0\}|$ for a fixed
+partition of $[0,1]$ into $B$ equal-width bins. The main analyses use
+$B^*=512$. As a separate diversity diagnostic we calculate the
+entropy-effective count $N_{\mathrm{eff}}(B)=\exp(H_B)$, where
+$H_B=-\sum_{i:p_i>0}p_i\log p_i$ and $p_i=n_i/N$, with $N$ the
+number of pixels. The relationship
+$1\leq N_{\mathrm{eff}}(B)\leq N_{\mathrm{occ}}(B)\leq B$
+holds for each finite histogram; the two counts are not interchangeable.
+
+We inspected 11 archived sigmoid Turing CA parameter folders. Each contains
+1,600 saved final states on an $80\times80$ grid ($N=6,400$).
+Figure~\ref{fig:dnos-convergence} reports $N_{\mathrm{occ}}(B)/B$
+and $\exp(H_B)/B$ for bin counts
+$B\in\{32,64,128,256,512,1024\}$. Both quantities were calculated
+from archived numerical states in $[0,1]$, averaged first within folders
+and then across the 11 folder means. The shaded bands show their
+descriptive standard deviation, not an uncertainty estimate on any
+continuum limit.
+
+All saved endpoints were included. Of 17,600 states, 15,345 were spatially
+constant at their saved numerical precision; these contribute $1/B$ to
+each normalised count. The observed decline with increasing $B$ therefore
+reflects the composition of these archived ensembles as well as the
+chosen binning. This is a bin-resolution sensitivity diagnostic, not a
+claim of convergence to a bin-free Hill-entropy reference. The underlying
+five-pool selection and reference estimator for the earlier version of
+Figure S2 could not be verified; the current figure is a new eleven-folder
+recalculation from the original sigmoid CA output, rather than a
+numerical reproduction of that historical graphic.
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=0.82\linewidth]{../figures/Methods/FigS2_sigmoid_CA_recomputed.png}
+  \captionsetup{font=scriptsize}
+  \caption{\textbf{Bin-resolution sensitivity of occupied-bin DNOS and
+  entropy-effective counts in the sigmoid Turing cellular automaton.}
+  Mean occupied-bin fraction $N_{\mathrm{occ}}(B)/B$ (solid) and
+  entropy-effective fraction $\exp(H_B)/B$ (dashed) for 11 archived
+  parameter folders (1,600 final states per folder; $80\times80$ pixels
+  per state). Bands denote $\pm1$ descriptive standard deviation across
+  folder means. All archived states, including spatially constant
+  endpoints, are retained. The curves illustrate dependence on bin
+  resolution, not convergence to a common bin-free reference.}
+  \figalt{Both normalized occupied-bin fraction and entropy-effective
+  fraction decrease as histogram bin count increases from 32 to 1024;
+  shaded bands show between-folder variation for the original sigmoid
+  Turing cellular-automaton states.}
+  \label{fig:dnos-convergence}
+\end{figure}
+

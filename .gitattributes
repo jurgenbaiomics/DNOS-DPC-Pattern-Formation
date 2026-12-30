@@ -1,2 +1,6 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Preserve exact recovered bytes, including historical CRLF line endings.
+* -text
+# The complete distribution includes these large original evidence files.
+Code/dnos_dpc_proneural_numba/outputs/paper_like/checkpoints.npz filter=lfs diff=lfs merge=lfs -text
+Code/revision_reproducibility/S2_DNOS/inputs/TuringP_05_22.zip filter=lfs diff=lfs merge=lfs -text
+Code/revision_reproducibility/S2_DNOS/inputs/TuringP_05_29.zip filter=lfs diff=lfs merge=lfs -text

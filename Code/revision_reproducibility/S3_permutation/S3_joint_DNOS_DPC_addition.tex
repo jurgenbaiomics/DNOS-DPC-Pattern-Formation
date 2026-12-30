@@ -1,0 +1,80 @@
+\paragraph{Joint DNOS--DPC histogram-permutation controls.}
+Random fields can have high DPC, so a high compression ratio cannot on its
+own be interpreted as organised biological structure. To examine DPC jointly
+with state-space occupancy, we analysed representative FitzHugh--Nagumo (FHN)
+and Gray--Scott concentration fields from the separate numerical examples in
+Sec.~\ref{sec:supp_numerical_sensitivity}, together with synthetic random-noise
+and stripe controls. The PDE configurations are additional validation examples,
+not samples drawn from the original figure-producing parameter sweeps.
+
+For each original field we computed DNOS on the min--max-normalised
+\emph{continuous} concentrations using $B^*=512$ intensity bins, as in the
+main Methods. The same normalized field was then quantised to row-major
+unsigned 8-bit bytes and compressed using gzip at level 9 to obtain DPC.
+Each field was randomly permuted $K=32$ times before quantisation, holding
+its empirical intensity distribution fixed. Consequently
+\[
+ \mathrm{DNOS}_{512}(I_{\mathrm{perm}}^{(k)})=
+ \mathrm{DNOS}_{512}(I)
+ \quad\text{for every }k,
+\]
+whereas compressibility can depend on spatial arrangement. We report the
+signed difference
+\[
+ \Delta_{\mathrm{arr}}(I)=\mathrm{DPC}(I)
+ -\operatorname{median}_{1\leq k\leq 32}\,
+   \mathrm{DPC}(I_{\mathrm{perm}}^{(k)}).
+\]
+Negative values indicate that the observed pixel arrangement is more
+compressible than a histogram-matched random arrangement.
+
+\begin{table}[htbp]
+\centering
+\captionsetup{font=small}
+\caption{Joint DNOS--DPC control for representative FHN and Gray--Scott
+concentration fields and independent synthetic images. DNOS is the number
+of occupied bins at $B^*=512$ in the normalized continuous field, and
+\emph{is identical for each row's original image and its 32 pixel-shuffled
+controls}. DPC values use the same 8-bit/gzip protocol as the main text;
+the shuffle column is the median of the 32 controls. Run A has a
+$50\times50$ grid and D a refined $100\times100$ grid. Each permutation
+comparison holds grid size and the full original pixel histogram fixed;
+$\Delta_{\mathrm{arr}}$ is a signed difference, not a percent change.}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcrrrr}
+\toprule
+Field & Grid & DNOS$_{512}$ & DPC & Shuffled DPC & $\Delta_{\mathrm{arr}}$ \\
+\midrule
+FHN field $a$ & 50$\times$50 & 477 & 0.9628 & 0.9720 & $-0.0092$ \\
+FHN field $b$ & 50$\times$50 & 495 & 1.0092 & 1.0092 & $+0.0000$ \\
+FHN field $a$ & 100$\times$100 & 511 & 0.8288 & 0.9505 & $-0.1217$ \\
+FHN field $b$ & 100$\times$100 & 511 & 0.8983 & 0.9922 & $-0.0939$ \\
+\addlinespace[2pt]
+Gray--Scott field $a$ & 50$\times$50 & 461 & 0.9944 & 0.9960 & $-0.0016$ \\
+Gray--Scott field $b$ & 50$\times$50 & 457 & 0.9944 & 0.9956 & $-0.0012$ \\
+Gray--Scott field $a$ & 100$\times$100 & 505 & 0.8841 & 0.9778 & $-0.0937$ \\
+Gray--Scott field $b$ & 100$\times$100 & 498 & 0.8839 & 0.9755 & $-0.0916$ \\
+\addlinespace[2pt]
+IID continuous noise & 50$\times$50 & 507 & 1.0092 & 1.0092 & $+0.0000$ \\
+Synthetic stripes & 50$\times$50 & 2 & 0.0176 & 0.1906 & $-0.1730$ \\
+\bottomrule
+\end{tabular}
+\label{tab:supp_histogram_shuffles}
+\end{table}
+
+For these chosen $100\times100$ patterned fields, the FHN activator retained
+DNOS $=511$ but DPC increased from $0.8288$ to a shuffled median of
+$0.9505$; the Gray--Scott activator retained DNOS $=505$ while DPC increased
+from $0.8841$ to $0.9778$. The corresponding $50\times50$ differences
+were smaller, and the FHN inhibitor at that resolution was indistinguishable
+from its shuffled surrogates by this compression protocol. Continuous
+independent noise had high DNOS ($507$) and DPC ($1.0092$), with DPC unchanged
+upon shuffling. Hence DNOS and DPC quantify distinct aspects of the observed
+fields (state occupancy and compressibility), but their numerical values do
+\emph{not} by themselves classify a pattern as organised or random.
+Arrangement-conditioned comparisons provide the more specific test of spatial
+compressibility beyond what is expected from the same occupied intensities.
+All observations are limited to these representative configurations and
+measurement resolutions; the tests do not imply universal pattern recognition
+or convergence across the parameter sweeps.

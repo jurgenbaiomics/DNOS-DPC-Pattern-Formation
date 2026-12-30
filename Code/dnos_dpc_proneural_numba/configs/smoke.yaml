@@ -1,0 +1,12 @@
+simulation:
+  grid_size: 25
+  n_iterations: 80
+  dtt: 0.01
+  noise_scale: 0.1
+  checkpoints: [0, 5, 10, 20, 40, 60, 80]
+
+experiment:
+  genotypes: ["WT", "EGF", "Delta", "Notch"]
+  n_runs_per_genotype: 2
+  parameter_design: "set_c"
+  seed: 1234

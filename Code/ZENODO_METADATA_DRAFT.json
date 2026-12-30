@@ -1,0 +1,38 @@
+{
+  "status": "DRAFT_LOCAL_RELEASE_CANDIDATE_NOT_DEPOSITED",
+  "title": "Code and recovered numerical evidence for A comparative operational framework for realized pattern diversity and structural complexity in reaction-diffusion and gene-regulatory models",
+  "creators": [
+    {
+      "name": "Riedel, Jurgen",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Barnes, Chris P.",
+      "affiliation": "University College London"
+    }
+  ],
+  "upload_type": "software",
+  "version": "2026.12.15-rc1",
+  "description": "Original pattern-formation code archive and recovered revision-specific FHN/Gray-Scott numerical-sensitivity, DNOS bin-resolution, permutation and grouped clustering analyses, with the paper-scale Drosophila Notch-Delta-EGF outputs. The archive documents remaining gaps in the historical spectral and pooled codec/UME sources. See README_ZENODO_CODE_ARCHIVE.md and revision_reproducibility/RECOVERY_REPORT.md.",
+  "keywords": [
+    "pattern formation",
+    "reaction-diffusion",
+    "DNOS",
+    "DPC",
+    "FitzHugh-Nagumo",
+    "Gray-Scott",
+    "Drosophila",
+    "Notch-Delta-EGF",
+    "reproducibility"
+  ],
+  "doi_currently_cited_in_manuscript": "10.5281/zenodo.14525543",
+  "new_zenodo_doi": null,
+  "publication_date": null,
+  "license": null,
+  "author_review_required": [
+    "Confirm creators and publication rights for all files and datasets.",
+    "Confirm archive-wide license; original package CITATION.cff says MIT while LICENSE contains an as-is notice.",
+    "Resolve historical source gaps and confirm Fig. S3 codec wording.",
+    "After deposit, record actual version DOI and update manuscript Data Availability and citation metadata as appropriate."
+  ]
+}

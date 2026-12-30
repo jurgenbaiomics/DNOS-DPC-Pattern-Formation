@@ -1,0 +1,42 @@
+{
+  "metrics": {
+    "arrangement_final_only": true,
+    "arrangement_surrogates": 32,
+    "bins": 512,
+    "codec": "gzip",
+    "dtype": "uint8"
+  },
+  "sigmoid_grid": {
+    "alpha": [
+      1.0,
+      0.5,
+      0.2,
+      0.1,
+      0.05
+    ],
+    "beta": [
+      2,
+      5,
+      10,
+      20,
+      50
+    ],
+    "theta": [
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ]
+  },
+  "thresholds": {
+    "dnos_thr": 0.10747663551401869,
+    "dpc_thr": 0.22678458622867972,
+    "quantile": 0.75
+  },
+  "transform_species": [
+    "A",
+    "N",
+    "multi"
+  ]
+}

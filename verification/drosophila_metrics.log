@@ -1,0 +1,5 @@
+Shape: (4000, 11, 4, 20, 20) channels: ['E' 'N' 'D' 'A'] times: [   0   10   25   50  100  200  400  800 1200 1600 2000]
+Runs by genotype: {'WT': 1000, 'EGF': 1000, 'Delta': 1000, 'Notch': 1000}
+Raw records: 220000
+Sampled raw records: 1320 Maximum absolute errors: {'dnos': 0.0, 'dpc': 0.0, 'ume': np.float64(9.71445146547012e-17)}
+PASS: all sampled raw DNOS/DPC/UME values match saved metrics.

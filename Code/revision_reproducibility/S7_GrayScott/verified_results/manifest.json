@@ -1,0 +1,35 @@
+{
+  "description": "NEW Gray-Scott five-run numerical-sensitivity validation, separate from historical Figure 4",
+  "parameters": {
+    "Da": 0.16,
+    "Db": 0.08,
+    "alpha": 0.04,
+    "beta": 0.06
+  },
+  "source_filename": "PDE_GSE_TuringPattern_param(1).py",
+  "source_sha256": "28df2044e90070f75c871732fd6a6654cdbf603d68cc7904602599872fe09ac9",
+  "seed": 20261121,
+  "base_width": 50,
+  "base_dx": 1.0,
+  "base_dt": 1.0,
+  "base_steps_actual_Euler_updates": 5000,
+  "base_T": 5000.0,
+  "source_kernel_one_step_max_abs_error": 2.220446049250313e-16,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5"
+  },
+  "solver": "Original uploaded and unmodified Gray-Scott update() used for all five runs.",
+  "boundary_conditions": "Periodic, as implemented by the original laplacian2D().",
+  "source_main_loop_note": "Original main() loops over range(steps) and calls update(...,steps) per iteration; consequently steps CLI argument corresponds to steps**2 Euler updates. This validation invokes update() ONCE per run with the stated actual Euler update count.",
+  "initial_conditions": "Original gs_initialiser() seeded for 50x50; fine-grid initial data obtained by periodic bilinear interpolation, exact at coarse nodes.",
+  "spatial_comparison": "Fine-grid solution sampled at exactly matching coarse nodes; same physical domain length and time step as run C.",
+  "descriptor_protocol": "Per-field min-max normalisation; 512-bin occupied histogram (DNOS); gzip(level9) on raw uint8 (DPC). This has not been checked for parity with the historical feature notebook.",
+  "duration_note": "Run A versus E is continuing physical evolution, NOT an estimate of discretisation error.",
+  "provenance_note": "Parameters selected from the original script example ranges and generate a structured fresh validation case; not claimed as a specific Figure 4 published configuration. The paper Table 2 lists alpha,beta <=0.01 and must be reconciled separately.",
+  "limitations": [
+    "Single chosen parameter set, single seeded initial condition, no parameter-wide guarantee.",
+    "Single spatial refinement is a sensitivity comparison, not a full asymptotic grid-convergence study."
+  ],
+  "figure_note": null
+}

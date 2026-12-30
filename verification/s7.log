@@ -1,0 +1,30 @@
+PASS FHN: original source SHA256, five saved fields (both channels), durations and all 8 L2/RMSE/DNOS/DPC rows; maximum numeric difference=0
+PASS GS: original source SHA256, five saved fields (both channels), durations and all 8 L2/RMSE/DNOS/DPC rows; maximum numeric difference=0
+[
+  {
+    "model": "FHN",
+    "parameters": {
+      "Da": 1.0,
+      "Db": 30.0,
+      "alpha": 0.05,
+      "beta": 2.0
+    },
+    "seed": 20261121,
+    "max_absolute_difference": 0.0,
+    "rows": 8,
+    "source_sha256": "35b0301d2d043b1cb8b5d61a8555f6a1e231e5aa6356f9fbde0ccf7399b7faee"
+  },
+  {
+    "model": "GS",
+    "parameters": {
+      "Da": 0.16,
+      "Db": 0.08,
+      "alpha": 0.04,
+      "beta": 0.06
+    },
+    "seed": 20261121,
+    "max_absolute_difference": 0.0,
+    "rows": 8,
+    "source_sha256": "28df2044e90070f75c871732fd6a6654cdbf603d68cc7904602599872fe09ac9"
+  }
+]

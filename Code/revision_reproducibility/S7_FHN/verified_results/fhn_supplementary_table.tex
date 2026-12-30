@@ -1,0 +1,20 @@
+% Auxiliary FHN test, NOT claimed as historic Figure 5 provenance.
+\begin{table}[t]
+\centering
+\caption{Numerical sensitivity for a new FitzHugh--Nagumo test at $D_a=1$, $D_b=30$, $\alpha=0.05$, $\beta=2$, $T=20$. Reported differences are relative $L^2$ discrepancies between paired final concentration fields, not errors against an exact solution. The spatially refined solution is sampled at the same observation points as the coarse grid. Duration changes represent physical evolution rather than a discretisation error.}
+\begin{tabular}{llrrr}
+\hline
+Comparison & Field & Relative $L^2$ (\%) & $\Delta$DNOS & $\Delta$DPC \\
+\hline
+A--B: $\Delta t/2$ & a & 0.02222 & 0 & -0.0004 \\
+A--B: $\Delta t/2$ & b & 0.0191 & 0 & 0 \\
+B--C: $\Delta t/4$ vs $\Delta t/2$ & a & 0.01115 & -1 & -0.0004 \\
+B--C: $\Delta t/4$ vs $\Delta t/2$ & b & 0.009583 & 0 & 0 \\
+C--D: $\Delta x/2$ & a & 20.07 & 7 & 0.0084 \\
+C--D: $\Delta x/2$ & b & 18.81 & -2 & 0 \\
+A--E: $1.5T$ & a & 13.25 & 10 & -0.0048 \\
+A--E: $1.5T$ & b & 9.546 & -1 & 0 \\
+\hline
+\end{tabular}
+\label{tab:fhn_new_sample_sensitivity}
+\end{table}

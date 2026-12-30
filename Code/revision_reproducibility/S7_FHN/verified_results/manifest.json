@@ -1,0 +1,25 @@
+{
+  "parameters": {
+    "Da": 1.0,
+    "Db": 30.0,
+    "alpha": 0.05,
+    "beta": 2.0
+  },
+  "seed": 20261121,
+  "base_n": 50,
+  "base_dt": 0.001,
+  "base_dx": 1.0,
+  "base_T": 20.0,
+  "original_file": "PDE_FHN_TuringPattern_param_V4.py",
+  "original_sha256": "35b0301d2d043b1cb8b5d61a8555f6a1e231e5aa6356f9fbde0ccf7399b7faee",
+  "source_parity_max_abs_three_steps": 1.3877787807814457e-17,
+  "numba_vs_original_full_baseline_max_abs": 3.5041414214731503e-16,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "initial_conditions": "Original Gaussian random fields, fixed seed; fine grid periodically interpolated from matching coarse fields.",
+  "solver": "Original unchanged simulate_pattern used for A and E. B,C,D use equivalent parity-checked Numba Euler stencil with adjustable dt and dx.",
+  "provenance": "New controlled numerical-validation sample; not a member of the historic FHN alpha=-10...18.5 parameter grid, and does not directly validate published Figure 5.",
+  "measurement": "DNOS uses 512-bin occupied histogram on per-field min-max normalised intensity. DPC uses raw uint8 gzip9. These descriptors have not been matched to historical notebook cache.",
+  "duration_note": "A vs E is continuing physical evolution at two final times, not an error against an exact solution.",
+  "figure_note": null
+}

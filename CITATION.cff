@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: Please cite the associated manuscript and the Zenodo record identified in the manuscript.
+title: "A comparative operational framework for realized pattern diversity and structural complexity in reaction-diffusion and gene-regulatory models — code and recovered evidence"
+authors:
+  - family-names: Riedel
+    given-names: Jurgen
+  - family-names: Barnes
+    given-names: Chris P.
+version: "1.0-rc1"
+type: software
+references:
+  - type: software
+    title: "Existing Zenodo archive cited in the manuscript"
+    doi: 10.5281/zenodo.14525543
+    authors:
+      - family-names: Riedel
+        given-names: Jurgen
+      - family-names: Barnes
+        given-names: Chris P.

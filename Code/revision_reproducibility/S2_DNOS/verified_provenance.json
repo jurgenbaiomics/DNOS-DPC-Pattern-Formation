@@ -1,0 +1,42 @@
+{
+  "source_archives": [
+    {
+      "archive": "TuringP_05_22.zip",
+      "sha256": "adac2feaf83ab13df6399910987c198a6c0f5b7c08ac559b338153eaa9c42fcb",
+      "pools": [
+        "TuringP_05_16",
+        "TuringP_05_17",
+        "TuringP_05_18",
+        "TuringP_05_19",
+        "TuringP_05_20",
+        "TuringP_05_21",
+        "TuringP_05_22"
+      ],
+      "state_files": 11200,
+      "image_files": 11200
+    },
+    {
+      "archive": "TuringP_05_29.zip",
+      "sha256": "f1ca0ea01dd8eb8d19e11026250b7af6df86df4677120433ccfe9da3b8b0701d",
+      "pools": [
+        "TuringP_05_25",
+        "TuringP_05_26",
+        "TuringP_05_28",
+        "TuringP_05_29"
+      ],
+      "state_files": 6400,
+      "image_files": 6400
+    }
+  ],
+  "num_pools": 11,
+  "num_states": 17600,
+  "constant_states": 15345,
+  "errors": [],
+  "image_state_pairs_missing_count": 0,
+  "prior_check": {
+    "occ_max_abs_mean_difference": 6.938893903907228e-17,
+    "entropy_max_abs_mean_difference": 1.0408340855860843e-16
+  },
+  "math_proof": "For each state with B bins, 1 <= N_occ(B) <= B; for a constant state N_occ(B)=1. If f is fraction constant in a complete pool, mean(N_occ/B) <= f/B+(1-f). For any choice of five complete source pools, their mean cannot exceed max_{pools} of this bound. Also by entropy support inequality, exp(H_B)<=N_occ(B) for every state.",
+  "historical_S2_notes": "Original figure approximate blue value at B=32 is 0.69; exact calculation/normalization/five-pool IDs unavailable. The bound at B=32 is calculated here for all pools. No claim that the original figure was computed using this formula."
+}

@@ -1,0 +1,23 @@
+% Validated new FHN and Gray--Scott numerical sensitivity samples, not historical Figure 4/5 sweeps.
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Numerical-sensitivity checks for two new structured reaction--diffusion examples. FHN: $D_a=1$, $D_b=30$, $\alpha=0.05$, $\beta=2$, $N=50$, $T=20$; Gray--Scott: $D_a=0.16$, $D_b=0.08$, $\alpha=0.04$, $\beta=0.06$, $N=50$, $T=5000$. The relative $L^2$ differences compare matched snapshots, and $\Delta$DPC and $\Delta$DNOS are computed at a common 50$\times$50 observation resolution. The spatial comparisons use coarse nodes of the refined grid. Duration sensitivity reflects continued physical evolution, not a discretisation error. These examples are distinct from the historical parameter sweeps and do not establish parameter-uniform convergence.}
+\begin{tabular}{llrrrrrr}
+\hline
+Model & Comparison & $L^2_a$(\%) & $L^2_b$(\%) & $\Delta$DPC$_a$ & $\Delta$DPC$_b$ & $\Delta$DNOS$_a$ & $\Delta$DNOS$_b$ \\
+\hline
+FHN & $A$--$B$ (temporal) & 0.02222 & 0.0191 & -0.0004 & 0 & 0 & 0 \\
+FHN & $B$--$C$ (temporal) & 0.01115 & 0.009583 & -0.0004 & 0 & -1 & 0 \\
+FHN & $C$--$D$ (spatial) & 20.07 & 18.81 & 0.0084 & 0 & 7 & -2 \\
+FHN & $A$--$E$ (duration) & 13.25 & 9.546 & -0.0048 & 0 & 10 & -1 \\
+\hline
+Gray--Scott & $A$--$B$ (temporal) & 0.7645 & 1.405 & 0.0004 & -0.0052 & 0 & -1 \\
+Gray--Scott & $B$--$C$ (temporal) & 0.3448 & 0.6385 & 0.0012 & 0.004 & -1 & 5 \\
+Gray--Scott & $C$--$D$ (spatial) & 5.587 & 10.34 & 0.0012 & 0.0044 & 10 & 16 \\
+Gray--Scott & $A$--$E$ (duration) & 10.37 & 18.46 & -0.012 & -0.0108 & -4 & 1 \\
+\hline
+\end{tabular}
+\label{tab:fhn_gs_aux_sensitivity}
+\end{table}

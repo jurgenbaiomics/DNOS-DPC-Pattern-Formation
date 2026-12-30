@@ -1,0 +1,10 @@
+Joint DNOS/DPC original vs matched shuffled medians:
+FHN                   A         a 50x50   DNOS=477 DPC=0.9628 shuffle=0.9720 delta=-0.0092
+FHN                   A         b 50x50   DNOS=495 DPC=1.0092 shuffle=1.0092 delta=+0.0000
+FHN                   D         a 100x100 DNOS=511 DPC=0.8288 shuffle=0.9505 delta=-0.1217
+FHN                   D         b 100x100 DNOS=511 DPC=0.8983 shuffle=0.9922 delta=-0.0939
+Gray--Scott           A         a 50x50   DNOS=461 DPC=0.9944 shuffle=0.9960 delta=-0.0016
+Gray--Scott           A         b 50x50   DNOS=457 DPC=0.9944 shuffle=0.9956 delta=-0.0012
+Gray--Scott           D         a 100x100 DNOS=505 DPC=0.8841 shuffle=0.9778 delta=-0.0937
+Gray--Scott           D         b 100x100 DNOS=498 DPC=0.8839 shuffle=0.9755 delta=-0.0916
+IID continuous noise  synthetic u 50x50   DNOS=507 DPC=1.0092 shuffle=1.0092 delta=+0.0000

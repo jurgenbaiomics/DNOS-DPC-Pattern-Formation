@@ -1,0 +1,20 @@
+% New standalone Gray--Scott validation sample; NOT the archived Figure 4 sweep.
+\begin{table}[t]
+\centering
+\caption{Numerical sensitivity of a new Gray--Scott test case ($D_u=0.16$, $D_v=0.08$, $\alpha=0.04$, $\beta=0.06$; $T=5000$, $N=50$). The relative $L^2$ discrepancies refer to concentration fields at matched physical observation points and times. The spatially refined solution is sampled at coarse-grid nodes, and DPC is evaluated at a common image resolution. Duration changes indicate physical evolution, not a numerical discretisation error.}
+\begin{tabular}{llrrr}
+\hline
+Comparison & Field & Rel. $L^2$ (\%) & $\Delta$DNOS & $\Delta$DPC \\
+\hline
+A--B: $\Delta t=1$ versus $0.5$ & a & 0.7645 & 0 & 0.0004 \\
+A--B: $\Delta t=1$ versus $0.5$ & b & 1.405 & -1 & -0.0052 \\
+B--C: $\Delta t=0.5$ versus $0.25$ & a & 0.3448 & -1 & 0.0012 \\
+B--C: $\Delta t=0.5$ versus $0.25$ & b & 0.6385 & 5 & 0.004 \\
+C--D: $\Delta x=1$ versus $0.5$ & a & 5.587 & 10 & 0.0012 \\
+C--D: $\Delta x=1$ versus $0.5$ & b & 10.34 & 16 & 0.0044 \\
+A--E: $T$ versus $1.5T$ & a & 10.37 & -4 & -0.012 \\
+A--E: $T$ versus $1.5T$ & b & 18.46 & 1 & -0.0108 \\
+\hline
+\end{tabular}
+\label{tab:gs_new_sample_sensitivity}
+\end{table}

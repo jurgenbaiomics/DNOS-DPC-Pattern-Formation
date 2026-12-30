@@ -1,0 +1,15 @@
+Processed TuringP_05_22.zip files 11200 total 11200
+Processed TuringP_05_29.zip files 6400 total 17600
+errors 0
+pool TuringP_05_16 n= 1600 constant= 1384 >0.01= 138
+pool TuringP_05_17 n= 1600 constant= 1374 >0.01= 147
+pool TuringP_05_18 n= 1600 constant= 1379 >0.01= 146
+pool TuringP_05_19 n= 1600 constant= 1393 >0.01= 173
+pool TuringP_05_20 n= 1600 constant= 1394 >0.01= 162
+pool TuringP_05_21 n= 1600 constant= 1414 >0.01= 165
+pool TuringP_05_22 n= 1600 constant= 1409 >0.01= 170
+pool TuringP_05_25 n= 1600 constant= 1399 >0.01= 180
+pool TuringP_05_26 n= 1600 constant= 1402 >0.01= 184
+pool TuringP_05_28 n= 1600 constant= 1401 >0.01= 193
+pool TuringP_05_29 n= 1600 constant= 1396 >0.01= 191
+outputs /workspace/scratch/602522a6fee9/repo_qa/S2_plot

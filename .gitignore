@@ -1,0 +1,14 @@
+# Local environments and generated rechecks (archived original files remain tracked).
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+*.egg-info/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+recheck/
+recheck_*/
+outputs/smoke/

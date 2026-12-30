@@ -1,0 +1,13 @@
+# Analysis settings for the paper-facing DNOS/DPC workflow.
+# These values match the measurement protocol described in the manuscript.
+seed: 2025
+metrics:
+  bins: 512
+  codec: "gzip"
+  dtype: "uint8"
+  arrangement_surrogates: 32
+  arrangement_final_only: true
+trajectory:
+  # Upper-quantile threshold used to coarse-grain the normalized DPC-DNOS plane
+  # into LL, HL, LH, and HH regimes.
+  regime_quantile: 0.75

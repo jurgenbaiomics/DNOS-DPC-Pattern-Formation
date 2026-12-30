@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: DNOS/DPC proneural-wave analysis toolkit
+message: If you use this code, please cite the associated Zenodo archive and manuscript.
+authors:
+  - family-names: Riedel
+    given-names: Jurgen
+  - family-names: Barnes
+    given-names: Chris P.
+doi: 10.5281/zenodo.14525543
+version: 0.2.0
+date-released: 2026-05-12
+license: MIT
